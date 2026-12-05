@@ -1,0 +1,68 @@
+1
+00:00:00,000 --> 00:00:03,500
+Welcome to the FeeFlow Customer Guide. Follow these 8 steps to manage students, track monthly fee payments, and automate WhatsApp reminders.
+
+2
+00:00:03,900 --> 00:00:07,400
+[Customer Step 1] New to FeeFlow? Click "Request access" on the sign-in screen and send your name, email, phone, and institute details.
+
+3
+00:00:07,400 --> 00:00:10,900
+[Customer Step 1] Once the Admin activates your account, enter your email and password and click "Sign in" to open your institute dashboard.
+
+4
+00:00:11,300 --> 00:00:14,800
+[Customer Step 2] Your dashboard displays this month’s Collected fees, Pending fees, Paid student count, and a live collection progress bar.
+
+5
+00:00:14,800 --> 00:00:17,800
+[Customer Step 2] Below the Students heading, check the current billing month and how many students you have added out of your plan limit.
+
+6
+00:00:18,200 --> 00:00:21,700
+[Customer Step 3] Click "+ Add student" and enter the student’s full name, 10-digit WhatsApp number, class or batch, and monthly fee in rupees.
+
+7
+00:00:21,700 --> 00:00:25,200
+[Customer Step 3] Click "Save" to add the student to your roster. You can tap any student’s name in the list anytime to update or delete them.
+
+8
+00:00:25,600 --> 00:00:29,100
+[Customer Step 4] When a student pays their monthly fee, simply tap the "Unpaid" pill next to their name to flip it to "Paid".
+
+9
+00:00:29,100 --> 00:00:32,600
+[Customer Step 4] Collected and Pending totals recalculate immediately. Use the All, Unpaid, and Paid tabs or Search bar to filter your list.
+
+10
+00:00:32,1000 --> 00:00:36,1000
+[Customer Step 5] Tap "Connect" on the reminders card. On a phone, select "Use phone number" to generate an 8-character WhatsApp link code.
+
+11
+00:00:36,1000 --> 00:00:40,500
+[Customer Step 5] Tap "Copy" and "Open WhatsApp" to enter the pairing code—or switch to "Scan QR code" if you are signing in on a computer.
+
+12
+00:00:40,900 --> 00:00:44,400
+[Customer Step 6] Once WhatsApp is linked, you can click "Send now" on the top banner anytime to remind all unpaid students immediately.
+
+13
+00:00:44,400 --> 00:00:47,900
+[Customer Step 6] Confirm the list of unpaid students in the popup dialog and click "Send now". Paid students are never messaged.
+
+14
+00:00:48,300 --> 00:00:52,300
+[Customer Step 7] Open Settings to turn on automatic reminders and select which days of the month (1 to 31) FeeFlow should message unpaid students.
+
+15
+00:00:52,300 --> 00:00:56,300
+[Customer Step 7] Customize your WhatsApp message using the Name, Fee, Month, and Institute chips, check the live preview, and click "Save changes".
+
+16
+00:00:56,700 --> 00:01:00,200
+[Customer Step 8] In Settings, set your Institute Name so your branding appears at the top of the app and inside every student’s WhatsApp reminder.
+
+17
+00:01:00,200 --> 00:01:03,700
+[Customer Step 8] Scroll to Account to check your subscription end date and student limit, change your password, or contact the Admin to renew.
+
